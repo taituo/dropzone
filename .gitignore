@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+.venv/
+e2e-*.jpg
+e2e.jsonl
+*.mp4

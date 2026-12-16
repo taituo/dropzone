@@ -1,0 +1,5 @@
+httpx
+mss>=10
+numpy
+pillow
+pynput
