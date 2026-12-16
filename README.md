@@ -8,8 +8,9 @@ Named after the place where skydivers land, and after the 1994 Wesley Snipes fil
 
 ![dropzone searches a stock page and sends a message](docs/demo.gif)
 
-*GPT-6.1 Terra plans and GPT-6 Luna reviews. The search runs on its own, and sending
-the message waits for a yes. Real speed.*
+*A real run at real speed on a small Finnish test page. GPT-6.1 Terra looks up the stock of
+a lamp and then fills in a message. GPT-6 Luna holds the send button for a yes, which the
+test script gives here.*
 
 ## How it works
 
@@ -114,7 +115,7 @@ python -m dropzone train --embed-url http://127.0.0.1:8081/v1
 
 | Measured | Result |
 |---|---|
-| Five browser tasks, GPT-6.1 Terra + GPT-6 Luna | 4/5 at first, then 5/5 in four runs after a fix |
+| Five browser tasks, GPT-6.1 Terra + GPT-6 Luna | 4/5 at first, then 5/5 in each of five runs after a fix |
 | Time to the first command, median | 3.4 s |
 | Tier 2 review, median | 3.5 s |
 | Tier 1, risky labels caught | 108/108 |
